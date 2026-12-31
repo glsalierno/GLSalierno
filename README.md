@@ -2,6 +2,8 @@
 
 I build research tools for chemical hazard screening, FTIR interpretation, and solvent selection at the Toxics Use Reduction Institute (TURI), UMass Lowell. My work brings together green chemistry, chemical engineering, and computational modeling.
 
+Landing page: [GLSalierno site](https://glsalierno.github.io/GLSalierno/) (published from `site/` once GitHub Pages is enabled).
+
 ## Start with what you want to do
 
 | I want to… | Start here |
